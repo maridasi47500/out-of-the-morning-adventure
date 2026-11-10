@@ -4,7 +4,7 @@
 - trajets en train, bus jusqu'à une ville
 - offre d'emploi , postuler à une offre d'emploi 
 - musiques écoutées
-- 
+- ajoute des compagnons de voyage qui vont voyager avec toi comme un vagabond , pour apprendre du code html web
 - Qui va vous guider à travers le côté obscur de la matinée ?
 
 Qui va te bercer quand le soleil ne te laissera pas dormir ?
@@ -16,8 +16,16 @@ Quand tu es ivre et tout seul ?
 Qui va vous guider à travers le côté obscur du matin ?
 
 - utilise un template de Cv "dawn" ou "Aurora"
+- ecoute de la musique sur ton chemin à pied
+- attraper un train
+- apprendre du code html web
+- jouer de la musique 
 
-*Would you dare travel from dusk till dawn?* This is not just an app. It’s
+
+
+*Would you dare
+
+travel from dusk till dawn?* This is not just an app. It’s
 a challenge to live deliberately, to move with the weather, to write your
 own story — one timestamp at a time.
 🎸 What If It Goes Right? What If It Goes Wrong?
