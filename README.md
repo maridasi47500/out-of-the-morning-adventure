@@ -1,7 +1,7 @@
 🌄 Out of the Morning: From Dusk Till Dawn
 - trajets à pied en groupe / équipe
-- 
-- trajets en train, bus jusqu'à une ville
+- tu dois faire le projet / sport ensemble , comme de la musique et /ou developpement web
+- il y a des trajets en train, bus jusqu'à une ville
 - offre d'emploi , postuler à une offre d'emploi 
 - musiques écoutées
 - ajoute des compagnons de voyage qui vont voyager avec toi comme un vagabond , pour apprendre du code html web
